@@ -1,7 +1,7 @@
 /* CSS General */
 
 
-.bg {
+body {
     background-image: url(../images/bg.jpg);
     background-repeat: repeat;
 }
