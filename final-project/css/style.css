@@ -27,6 +27,7 @@ main {
 
 
 main, .card {
-    width: 60%;
+    width: 100%;
     margin-inline: auto;
+    height: auto;
 }
